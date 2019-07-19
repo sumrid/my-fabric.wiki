@@ -1,3 +1,3 @@
 Welcome to the my-fabric wiki!
 
-### [Manual Step](asdfsdf)
+### [Manual Step](https://github.com/sumrid/my-fabric/wiki/Manual-Stap)
