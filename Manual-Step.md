@@ -1,4 +1,4 @@
-# Gen key CA for all entity
+## Gen key CA for all entity
 เพิ่มองค์กร (org) เข้าไปที่ไฟล์ crypto-config.yaml
 ```
 ../bin/cryptogen generate --config=./crypto-config.yaml
