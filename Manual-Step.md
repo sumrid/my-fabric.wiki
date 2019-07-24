@@ -1,9 +1,13 @@
-## Gen key CA for all entity
-เพิ่มองค์กร (org) เข้าไปที่ไฟล์ crypto-config.yaml
-```
-../bin/cryptogen generate --config=./crypto-config.yaml
-export FABRIC_CFG_PATH=$PWD
-```
+ขั้นตอนต่อไปนี้ เป็นการลงรายละเอียดของ byfn ว่ามีอะไรบ้าง
+
+## 1.Gen key CA for all entity
+* **1.1 เพิ่มองค์กร (org) เข้าไปที่ไฟล์ crypto-config.yaml**  
+    ในขั้นตอนนี้จะเป็นการ generate key สำหรับทุกๆ entity ในเครือข่าย blockchain ของเรา  
+    โดยจะทำการอ่านไฟล์ crypto-config.yaml เพื่อดูว่าในเครือข่ายมี entity ใดอยู่บ้าง
+    ```
+    ../bin/cryptogen generate --config=./crypto-config.yaml
+    export FABRIC_CFG_PATH=$PWD
+    ```
 
 ### Create genesis block เป็นการสร้าง block แรก
 ```
@@ -28,7 +32,7 @@ export CHANNEL_NAME=mychannel
   -channelID $CHANNEL_NAME -asOrg Org3MSP
 ```
 
-# Start network
+## 2.Start network
 `docker-compose -f docker-compose-cli.yaml up -d`
 
 ### เข้าไปใน cli
