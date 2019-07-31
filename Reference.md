@@ -15,3 +15,7 @@
 
 ## WLS 2
 * [wls 2 networking](https://docs.microsoft.com/en-us/windows/wsl/wsl2-ux-changes)
+
+## อ้างอิง
+* [ตัวแบบความไว้วางใจที่มีอิทธิพลต่อการมีส่วนร่วมโครงการระดมทุนเพื่อการกุศล](https://www.tci-thaijo.org/index.php/CBSReview/article/view/179693/127610)
+* [บริจาคอย่างไรให้ถูกหลักภาษีอากร](https://www.tci-thaijo.org/index.php/utccjournalhs/article/view/187068)
