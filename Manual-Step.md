@@ -105,7 +105,7 @@ CORE_PEER_LOCALMSPID="Org3MSP"
 CORE_PEER_TLS_ROOTCERT_FILE=/opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/peerOrganizations/org3.example.com/peers/peer1.org3.example.com/tls/ca.crt
 ```
 
-### 2.3 สร้าง channel โดยเข้าไปใน container cli**
+### 2.3 สร้าง channel โดยเข้าไปใน container cli
 เลือกให้ 1 peer เป็นคนสร้าง channel  
 จากด้านล่างเราให้ peer0.org1 เป็นคนสร้าง channel  
 โดยทำการ set variable เป็น peer0.org1
