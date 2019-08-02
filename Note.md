@@ -1,7 +1,7 @@
 [Pledgecamp](https://pledgecamp.com/)  
 [Whitepaper](https://pledgecamp.com/__pdf/pledgecamp_whitepaper_v2-2_en.pdf)  
 
-_**เป็นการแปล whitepaper ของ Pledgecamp_
+_**เป็นการแปลมาจาก whitepaper ของ Pledgecamp_
 ## :bulb: Backer Insurance
 Backer Insurance เป็นคุณลักษณะด้านความปลอดภัยที่ไม่เหมือนใครของ Pledgecamp ที่บังคับใช้ความรับผิดชอบโดยเพิ่มขีดความสามารถให้ผู้สนับสนุนในการตรวจสอบผลงานของพวกเขา สัญญาที่ชาญฉลาด(Smart Contract) ถือเป็นร้อยละของเงินทุนแคมเปญในสัญญาซึ่งปล่อยให้กับผู้สร้างตามความสำเร็จของโครงการ  
 เหตุการณ์สำคัญ(Milestone) ถูกกำหนดไว้ก่อนที่จะระดมทุนเพื่อให้ความคาดหวังระหว่างผู้สร้างและผู้สนับสนุนมีความชัดเจนตั้งแต่เริ่มต้น
