@@ -15,7 +15,8 @@
 * [อยากเริ่ม Vue.js ต้องทำไง ?? ก็เข้ามาเดะ !!](https://stories.sellsuki.co.th/%E0%B8%AD%E0%B8%A2%E0%B8%B2%E0%B8%81%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1-vue-js-%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B8%B3%E0%B9%84%E0%B8%87-%E0%B8%81%E0%B9%87%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A1%E0%B8%B2%E0%B9%80%E0%B8%94%E0%B8%B0-427afe72c5a7)
 * [Awesome Vue.js รวม lib](https://github.com/vuejs/awesome-vue)
 * [[Vue Native] คือ อะไร ทำความรู้จัก และเริ่มต้นสร้าง Project](https://medium.com/jed-ng/vue-native-%E0%B8%84%E0%B8%B7%E0%B8%AD%E0%B8%AD%E0%B8%B0%E0%B9%84%E0%B8%A3-%E0%B8%97%E0%B8%B3%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%B9%E0%B9%89%E0%B8%88%E0%B8%B1%E0%B8%81-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B8%95%E0%B9%89%E0%B8%99%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87-project-5913eda9b7dc)
-
+## React
+* [มาทำ (React) Native App แบบง่ายๆด้วย Expo กันเถอะ](https://blog.happioteam.com/%E0%B8%A1%E0%B8%B2%E0%B8%97%E0%B8%B3-react-native-app-%E0%B9%81%E0%B8%9A%E0%B8%9A%E0%B8%87%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B9%86%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2-expo-%E0%B8%81%E0%B8%B1%E0%B8%99/)
 ## WSL 2
 * [WSL 2 networking](https://docs.microsoft.com/en-us/windows/wsl/wsl2-ux-changes)
 
