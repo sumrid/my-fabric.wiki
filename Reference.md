@@ -1,4 +1,5 @@
 ## Hyperledger
+* [Fabric docs (v1.4)](https://hyperledger-fabric.readthedocs.io/en/release-1.4/)
 * [Fabric ca docs](https://hyperledger-fabric-ca.readthedocs.io/en/release-1.4/users-guide.html#getting-identity-mixer-credential)
 ## Node.js
 * [Node.js | Test doubles ด้วย Sinon.js](https://khasathan.in.th/archives/1370/nodejs-test-doubles-%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2-sinonjs)
@@ -13,9 +14,12 @@
 * [อยากเริ่ม Vue.js ต้องทำไง ?? ก็เข้ามาเดะ !!](https://stories.sellsuki.co.th/%E0%B8%AD%E0%B8%A2%E0%B8%B2%E0%B8%81%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1-vue-js-%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B8%B3%E0%B9%84%E0%B8%87-%E0%B8%81%E0%B9%87%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A1%E0%B8%B2%E0%B9%80%E0%B8%94%E0%B8%B0-427afe72c5a7)
 * [Awesome Vue.js](https://github.com/vuejs/awesome-vue)
 
-## WLS 2
-* [wls 2 networking](https://docs.microsoft.com/en-us/windows/wsl/wsl2-ux-changes)
+## WSL 2
+* [WSL 2 networking](https://docs.microsoft.com/en-us/windows/wsl/wsl2-ux-changes)
 
 ## อ้างอิง
 * [ตัวแบบความไว้วางใจที่มีอิทธิพลต่อการมีส่วนร่วมโครงการระดมทุนเพื่อการกุศล](https://www.tci-thaijo.org/index.php/CBSReview/article/view/179693/127610)
 * [บริจาคอย่างไรให้ถูกหลักภาษีอากร](https://www.tci-thaijo.org/index.php/utccjournalhs/article/view/187068)
+* [เทใจดอทคอม](https://taejai.com/th/about/)
+* [Pledgecamp  is securing the future of crowdfunding
+with blockchain.](https://pledgecamp.com)
