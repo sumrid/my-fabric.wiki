@@ -1,6 +1,7 @@
 ## Hyperledger
 * [Fabric docs (v1.4)](https://hyperledger-fabric.readthedocs.io/en/release-1.4/)
 * [Fabric ca docs](https://hyperledger-fabric-ca.readthedocs.io/en/release-1.4/users-guide.html#getting-identity-mixer-credential)
+* [Fabric SDK](https://fabric-sdk-node.github.io/release-1.4/index.html)
 ## Node.js
 * [Node.js | Test doubles ด้วย Sinon.js](https://khasathan.in.th/archives/1370/nodejs-test-doubles-%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2-sinonjs)
 * [Node.js Tests: Mocking HTTP Requests](https://scotch.io/tutorials/nodejs-tests-mocking-http-requests)
