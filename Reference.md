@@ -1,6 +1,7 @@
 ## Hyperledger
 * [Fabric docs (v1.4)](https://hyperledger-fabric.readthedocs.io/en/release-1.4/)
 * [Fabric ca docs](https://hyperledger-fabric-ca.readthedocs.io/en/release-1.4/users-guide.html#getting-identity-mixer-credential)
+* [Fabric ledger](https://hyperledger-fabric.readthedocs.io/en/release-1.4/ledger/ledger.html#)
 * [Fabric SDK](https://fabric-sdk-node.github.io/release-1.4/index.html)
 * [Hyperledger Fabric explained - configtx.yaml](https://chaincodedevs.com/showthread.php?tid=154)
 
