@@ -5,6 +5,7 @@
 * [Fabric SDK](https://fabric-sdk-node.github.io/release-1.4/index.html)
 * [Hyperledger Fabric explained - configtx.yaml](https://chaincodedevs.com/showthread.php?tid=154)
 * [Hyperledger Fabric Disaster Recovery Methods](https://www.skcript.com/svr/hyperledger-fabric-disaster-recovery-methods/)
+* [Use a Mock Shim to Test a Chaincode](https://docs.oracle.com/en/cloud/paas/blockchain-cloud/user/use-mock-shim-test-chaincode.html)
 
 ## Node.js
 * [Node.js | Test doubles ด้วย Sinon.js](https://khasathan.in.th/archives/1370/nodejs-test-doubles-%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2-sinonjs)
