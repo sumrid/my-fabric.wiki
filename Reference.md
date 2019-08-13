@@ -21,6 +21,7 @@
 * [ทำ Stateless Authentication บน Express ด้วย Passport.js + JWT](https://medium.com/@kennwuttisasiwat/%E0%B8%97%E0%B8%B3-authentication-%E0%B8%9A%E0%B8%99-express-%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2-passport-js-jwt-34fb1169a410)
 * [Tracing Express services with zipkin-js](https://medium.com/trabe/tracing-express-services-with-zipkin-js-6e5c5680467e)
 * [How to Update Node.js to Latest Version](https://www.hostingadvice.com/how-to/update-node-js-latest-version/)
+* [[JavaScript] forEach, for-in และ for-of ใช้ต่างกันยังไง?](https://www.babelcoder.com/blog/posts/for-each-vs-for-in-vs-for-of)
 
 ## Vue.js
 * [เริ่มต้นเขียน Vue.js ด้วย Vue CLI 3](https://blog.thinknet.co.th/tech/%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B8%95%E0%B9%89%E0%B8%99%E0%B9%80%E0%B8%82%E0%B8%B5%E0%B8%A2%E0%B8%99-vue-js-%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2-vue-cli-3)
