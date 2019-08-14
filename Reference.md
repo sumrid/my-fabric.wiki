@@ -6,6 +6,8 @@
 * [Hyperledger Fabric explained - configtx.yaml](https://chaincodedevs.com/showthread.php?tid=154)
 * [Hyperledger Fabric Disaster Recovery Methods](https://www.skcript.com/svr/hyperledger-fabric-disaster-recovery-methods/)
 * [Use a Mock Shim to Test a Chaincode](https://docs.oracle.com/en/cloud/paas/blockchain-cloud/user/use-mock-shim-test-chaincode.html)
+* [:mag: Hyperledger Composer: fabric-ca request register failed with errors after machine restart
+](https://stackoverflow.com/questions/52774722/hyperledger-composer-fabric-ca-request-register-failed-with-errors-after-machin)
 
 ## Node.js
 * [Node.js | Express คืออะไร ?](https://zakoschool.herokuapp.com/%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99/nodejs/express_home)
