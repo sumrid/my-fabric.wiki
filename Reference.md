@@ -23,6 +23,12 @@
 * [ทำ Stateless Authentication บน Express ด้วย Passport.js + JWT](https://medium.com/@kennwuttisasiwat/%E0%B8%97%E0%B8%B3-authentication-%E0%B8%9A%E0%B8%99-express-%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2-passport-js-jwt-34fb1169a410)
 * [Tracing Express services with zipkin-js](https://medium.com/trabe/tracing-express-services-with-zipkin-js-6e5c5680467e)
 * [How to Update Node.js to Latest Version](https://www.hostingadvice.com/how-to/update-node-js-latest-version/)
+* [:mag: How to access and test an internal (non-exports) function in a node.js module?
+](https://stackoverflow.com/questions/14874208/how-to-access-and-test-an-internal-non-exports-function-in-a-node-js-module)
+
+## Jest
+* [Jest คืออะไร? + เริ่มต้นเขียน Test ด้วย Jest กันดีกว่า](https://devahoy.com/blog/2019/08/getting-started-with-testing-and-jest/)
+* [[Jest] ว่าด้วยเรื่อง Mock Mock](https://engineering.thinknet.co.th/jest-%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87-mock-mock-1c8fce2505ef)
 
 ## JavaScript
 * [[JavaScript] forEach, for-in และ for-of ใช้ต่างกันยังไง?](https://www.babelcoder.com/blog/posts/for-each-vs-for-in-vs-for-of)
