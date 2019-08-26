@@ -48,6 +48,9 @@
 * [[React Native] คืออะไร ทำความรู้จัก และเริ่มต้นสร้าง Project](https://medium.com/jed-ng/react-native-%E0%B8%97%E0%B8%B3%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%B9%E0%B9%89%E0%B8%88%E0%B8%B1%E0%B8%81-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B8%95%E0%B9%89%E0%B8%99%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87-project-91788ef6cac3)
 * [สร้าง App ด้วย React-native ฉบับทำตามได้เลย [ios + android]](https://medium.com/@uooworapon/%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87-app-%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2-react-native-%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B3%E0%B8%95%E0%B8%B2%E0%B8%A1%E0%B9%84%E0%B8%94%E0%B9%89%E0%B9%80%E0%B8%A5%E0%B8%A2-ios-android-b299763ab9ec)
 
+## HTTP
+* [http error 304 คือ?](http://www.javascriptthai.com/clear-the-cache-in-javascript-%E0%B8%A5%E0%B8%87-code-js-%E0%B9%81%E0%B8%A5%E0%B9%89%E0%B8%A7-code-%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%80%E0%B8%9B%E0%B8%A5%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%99/)
+
 ## Docker
 * [How To Remove Docker Images, Containers, and Volumes](https://www.digitalocean.com/community/tutorials/how-to-remove-docker-images-containers-and-volumes)
 * [A Better Way to Develop Node.js with Docker](https://hackernoon.com/a-better-way-to-develop-node-js-with-docker-cd29d3a0093)
