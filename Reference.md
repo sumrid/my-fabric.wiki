@@ -29,6 +29,7 @@
 ## Jest
 * [Jest คืออะไร? + เริ่มต้นเขียน Test ด้วย Jest กันดีกว่า](https://devahoy.com/blog/2019/08/getting-started-with-testing-and-jest/)
 * [[Jest] ว่าด้วยเรื่อง Mock Mock](https://engineering.thinknet.co.th/jest-%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87-mock-mock-1c8fce2505ef)
+* [How to Use Jest to Mock Constructors](https://bambielli.com/til/2018-01-07-mocking-constructors/)
 
 ## JavaScript
 * [[JavaScript] forEach, for-in และ for-of ใช้ต่างกันยังไง?](https://www.babelcoder.com/blog/posts/for-each-vs-for-in-vs-for-of)
