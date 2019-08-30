@@ -63,6 +63,8 @@
 ## WSL 2
 * [WSL 2 networking](https://docs.microsoft.com/en-us/windows/wsl/wsl2-ux-changes)
 
+## Git
+* [git force pull](https://gist.github.com/vladimirtsyupko/10964772)
 ## ElementaryOS
 * [List of keyboard shortcuts for Terminal](https://elementaryos.stackexchange.com/questions/981/list-of-keyboard-shortcuts-for-terminal)
 
