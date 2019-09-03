@@ -6,7 +6,7 @@
 * [Hyperledger Fabric explained - configtx.yaml](https://chaincodedevs.com/showthread.php?tid=154)
 * [Hyperledger Fabric Disaster Recovery Methods](https://www.skcript.com/svr/hyperledger-fabric-disaster-recovery-methods/)
 * [Use a Mock Shim to Test a Chaincode](https://docs.oracle.com/en/cloud/paas/blockchain-cloud/user/use-mock-shim-test-chaincode.html)
-* [:mag: Hyperledger Composer: fabric-ca request register failed with errors after machine restart
+* [:wrench: Hyperledger Composer: fabric-ca request register failed with errors after machine restart
 ](https://stackoverflow.com/questions/52774722/hyperledger-composer-fabric-ca-request-register-failed-with-errors-after-machin)
 
 ## Node.js
@@ -23,7 +23,7 @@
 * [ทำ Stateless Authentication บน Express ด้วย Passport.js + JWT](https://medium.com/@kennwuttisasiwat/%E0%B8%97%E0%B8%B3-authentication-%E0%B8%9A%E0%B8%99-express-%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2-passport-js-jwt-34fb1169a410)
 * [Tracing Express services with zipkin-js](https://medium.com/trabe/tracing-express-services-with-zipkin-js-6e5c5680467e)
 * [How to Update Node.js to Latest Version](https://www.hostingadvice.com/how-to/update-node-js-latest-version/)
-* [:mag: How to access and test an internal (non-exports) function in a node.js module?
+* [:wrench: How to access and test an internal (non-exports) function in a node.js module?
 ](https://stackoverflow.com/questions/14874208/how-to-access-and-test-an-internal-non-exports-function-in-a-node-js-module)
 
 ## Jest
@@ -41,8 +41,8 @@
 * [Awesome Vue.js รวม lib](https://github.com/vuejs/awesome-vue)
 * [[Vue Native] คือ อะไร ทำความรู้จัก และเริ่มต้นสร้าง Project](https://medium.com/jed-ng/vue-native-%E0%B8%84%E0%B8%B7%E0%B8%AD%E0%B8%AD%E0%B8%B0%E0%B9%84%E0%B8%A3-%E0%B8%97%E0%B8%B3%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%B9%E0%B9%89%E0%B8%88%E0%B8%B1%E0%B8%81-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B8%95%E0%B9%89%E0%B8%99%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87-project-5913eda9b7dc)
 * [สร้าง Single Page Application ด้วย Vue.js และ Firebase authentication](https://medium.com/firebasethailand/%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87-single-page-application-%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2-vue-js-%E0%B9%81%E0%B8%A5%E0%B8%B0-firebase-authentication-1c8219aa77bd)
-* [:mag: How to get network ip](https://forum.vuejs.org/t/how-to-get-network-ip/64432)
-* [:mag: Using event modifier .prevent in Vue to submit form without redirection](https://stackoverflow.com/questions/48028718/using-event-modifier-prevent-in-vue-to-submit-form-without-redirection)
+* [:wrench: How to get network ip](https://forum.vuejs.org/t/how-to-get-network-ip/64432)
+* [:wrench: Using event modifier .prevent in Vue to submit form without redirection](https://stackoverflow.com/questions/48028718/using-event-modifier-prevent-in-vue-to-submit-form-without-redirection)
 
 ## Vuex
 * [ไขข้อสงสัย.. ทำไม ? ต้อง Vuex ..](https://stories.sellsuki.co.th/%E0%B9%84%E0%B8%82%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%AA%E0%B8%87%E0%B8%AA%E0%B8%B1%E0%B8%A2-%E0%B8%97%E0%B8%B3%E0%B9%84%E0%B8%A1-%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%87-vuex-2f8e10c72088)
@@ -69,7 +69,7 @@
 * [WSL 2 networking](https://docs.microsoft.com/en-us/windows/wsl/wsl2-ux-changes)
 
 ## Git
-* [git force pull](https://gist.github.com/vladimirtsyupko/10964772)
+* [:wrench: git force pull](https://gist.github.com/vladimirtsyupko/10964772)
 ## ElementaryOS
 * [List of keyboard shortcuts for Terminal](https://elementaryos.stackexchange.com/questions/981/list-of-keyboard-shortcuts-for-terminal)
 
