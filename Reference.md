@@ -77,6 +77,9 @@
 ## ElementaryOS
 * [List of keyboard shortcuts for Terminal](https://elementaryos.stackexchange.com/questions/981/list-of-keyboard-shortcuts-for-terminal)
 
+## Linux
+* [Linux command](https://linux.die.net/man/)
+
 ## อ้างอิง
 * [ตัวแบบความไว้วางใจที่มีอิทธิพลต่อการมีส่วนร่วมโครงการระดมทุนเพื่อการกุศล](https://www.tci-thaijo.org/index.php/CBSReview/article/view/179693/127610)
 * [บริจาคอย่างไรให้ถูกหลักภาษีอากร](https://www.tci-thaijo.org/index.php/utccjournalhs/article/view/187068)
