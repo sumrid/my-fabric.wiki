@@ -80,6 +80,9 @@
 ## Linux
 * [Linux command](https://linux.die.net/man/)
 
+## Web site
+* [ใช้ GCP f1-micro รันเว็บไซต์ส่วนตัวฟรีๆ](https://www.patranun.com/2019/06/24/lamp-stack-install-optimize/)
+
 ## อ้างอิง
 * [ตัวแบบความไว้วางใจที่มีอิทธิพลต่อการมีส่วนร่วมโครงการระดมทุนเพื่อการกุศล](https://www.tci-thaijo.org/index.php/CBSReview/article/view/179693/127610)
 * [บริจาคอย่างไรให้ถูกหลักภาษีอากร](https://www.tci-thaijo.org/index.php/utccjournalhs/article/view/187068)
