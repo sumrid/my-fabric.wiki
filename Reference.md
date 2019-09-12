@@ -89,3 +89,4 @@
 * [เทใจดอทคอม](https://taejai.com/th/about/)
 * [Pledgecamp  is securing the future of crowdfunding
 with blockchain.](https://pledgecamp.com)
+* [[กรมสรรพากร] ตารางสรุปใบกำกับภาษี / ใบรับ](https://www.rd.go.th/publish/38061.0.html)
