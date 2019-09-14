@@ -90,3 +90,4 @@
 * [Pledgecamp  is securing the future of crowdfunding
 with blockchain.](https://pledgecamp.com)
 * [[กรมสรรพากร] ตารางสรุปใบกำกับภาษี / ใบรับ](https://www.rd.go.th/publish/38061.0.html)
+* [[กรมสรรพากร] คู่มือใบกำกับภาษี](http://www.rd.go.th/publish/fileadmin/user_upload/ebook/taxinvoice.pdf)
