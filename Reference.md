@@ -38,6 +38,7 @@
 ## JavaScript
 * [[JavaScript] forEach, for-in และ for-of ใช้ต่างกันยังไง?](https://www.babelcoder.com/blog/posts/for-each-vs-for-in-vs-for-of)
 * [19+ JavaScript Shorthand Coding Techniques](https://www.sitepoint.com/shorthand-javascript-techniques/)
+* [Copying Objects in JavaScript](https://scotch.io/bar-talk/copying-objects-in-javascript)
 
 ## Vue.js
 * [เริ่มต้นเขียน Vue.js ด้วย Vue CLI 3](https://blog.thinknet.co.th/tech/%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B8%95%E0%B9%89%E0%B8%99%E0%B9%80%E0%B8%82%E0%B8%B5%E0%B8%A2%E0%B8%99-vue-js-%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2-vue-cli-3)
