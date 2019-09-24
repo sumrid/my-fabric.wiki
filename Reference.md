@@ -7,6 +7,7 @@
 * [Hyperledger Fabric Disaster Recovery Methods](https://www.skcript.com/svr/hyperledger-fabric-disaster-recovery-methods/)
 * [Use a Mock Shim to Test a Chaincode](https://docs.oracle.com/en/cloud/paas/blockchain-cloud/user/use-mock-shim-test-chaincode.html)
 * [ทำความเข้าใจ Building Your First Network จากเว็บหลักของ Hyperledger-Fabric ทีละขั้นตอนอย่างละเอียด](https://www.udemy.com/course/understanding-your-first-hyperledger-fabric-network/)
+* [High-Throughput Network](https://github.com/hyperledger/fabric-samples/tree/release/high-throughput)
 * [:information_source:  Hyperledger Fabric and how it isn’t concurrent out of the box.](https://medium.com/wearetheledger/hyperledger-fabric-concurrency-really-eccd901e4040)
 * [:wrench: Hyperledger Composer: fabric-ca request register failed with errors after machine restart
 ](https://stackoverflow.com/questions/52774722/hyperledger-composer-fabric-ca-request-register-failed-with-errors-after-machin)
