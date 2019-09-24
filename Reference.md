@@ -87,6 +87,7 @@
 ## Git
 * [:wrench: git force pull](https://gist.github.com/vladimirtsyupko/10964772)
 * [Git: เริ่มต้นใช้งาน Git](https://medium.com/open-source-technology/git-%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B8%95%E0%B9%89%E0%B8%99%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%87%E0%B8%B2%E0%B8%99-git-e8f873a4fdc)
+* [[Git] ว่าด้วยเรื่องของการ merge](http://www.somkiat.cc/git-merge/)
 
 ## ElementaryOS
 * [List of keyboard shortcuts for Terminal](https://elementaryos.stackexchange.com/questions/981/list-of-keyboard-shortcuts-for-terminal)
