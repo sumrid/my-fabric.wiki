@@ -43,6 +43,7 @@
 ## JavaScript
 * [[JavaScript] forEach, for-in และ for-of ใช้ต่างกันยังไง?](https://www.babelcoder.com/blog/posts/for-each-vs-for-in-vs-for-of)
 * [[JavaScript] จัดการ Array แบบง่ายๆ ด้วย Map, Filter, Reduce และผองเพื่อน](https://medium.com/@camp191/javascript-%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%81%E0%B8%B2%E0%B8%A3-array-%E0%B9%81%E0%B8%9A%E0%B8%9A%E0%B8%87%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B9%86-%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2-map-filter-reduce-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%9C%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99-bfc84e59ebae)
+* [พื้นฐาน ES2015 (ES6) สำหรับการเขียน JavaScript สมัยใหม่](https://www.babelcoder.com/blog/posts/introduction-to-es2015)
 * [How to merge two objects in JavaScript](https://flaviocopes.com/how-to-merge-objects-javascript/)
 * [19+ JavaScript Shorthand Coding Techniques](https://www.sitepoint.com/shorthand-javascript-techniques/)
 * [Copying Objects in JavaScript](https://scotch.io/bar-talk/copying-objects-in-javascript)
