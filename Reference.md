@@ -33,6 +33,7 @@
 * [How to Update Node.js to Latest Version](https://www.hostingadvice.com/how-to/update-node-js-latest-version/)
 * [:wrench: How to access and test an internal (non-exports) function in a node.js module?
 ](https://stackoverflow.com/questions/14874208/how-to-access-and-test-an-internal-non-exports-function-in-a-node-js-module)
+* [🔧 How can I update my nodeJS to the latest version?](https://askubuntu.com/questions/426750/how-can-i-update-my-nodejs-to-the-latest-version)
 
 ## Testing + Jest
 * [Jest คืออะไร? + เริ่มต้นเขียน Test ด้วย Jest กันดีกว่า](https://devahoy.com/blog/2019/08/getting-started-with-testing-and-jest/)
