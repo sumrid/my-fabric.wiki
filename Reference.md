@@ -104,9 +104,10 @@
 ## อ้างอิง
 * [ตัวแบบความไว้วางใจที่มีอิทธิพลต่อการมีส่วนร่วมโครงการระดมทุนเพื่อการกุศล](https://www.tci-thaijo.org/index.php/CBSReview/article/view/179693/127610)
 * [บริจาคอย่างไรให้ถูกหลักภาษีอากร](https://www.tci-thaijo.org/index.php/utccjournalhs/article/view/187068)
-* [เทใจดอทคอม](https://taejai.com/th/about/)
-* [Pledgecamp  is securing the future of crowdfunding
+* [[web] เทใจดอทคอม](https://taejai.com/th/about/)
+* [[web] Pledgecamp  is securing the future of crowdfunding
 with blockchain.](https://pledgecamp.com)
+* [[web] Alice: Blockchain for good](https://alice.si/#Top)
 * [[กรมสรรพากร] ตารางสรุปใบกำกับภาษี / ใบรับ](https://www.rd.go.th/publish/38061.0.html)
 * [[กรมสรรพากร] คู่มือใบกำกับภาษี](http://www.rd.go.th/publish/fileadmin/user_upload/ebook/taxinvoice.pdf)
 * [[ตัวอย่างการข้อมูลใบ Invoice] Invoiced is an API for billing customers and getting paid.](https://invoiced.com/docs/api/#introduction)
