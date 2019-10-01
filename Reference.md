@@ -108,6 +108,7 @@
 * [[web] Pledgecamp  is securing the future of crowdfunding
 with blockchain.](https://pledgecamp.com)
 * [[web] Alice: Blockchain for good](https://alice.si/#Top)
+* [[web] TraceDonate](https://www.tracedonate.com/)
 * [[กรมสรรพากร] ตารางสรุปใบกำกับภาษี / ใบรับ](https://www.rd.go.th/publish/38061.0.html)
 * [[กรมสรรพากร] คู่มือใบกำกับภาษี](http://www.rd.go.th/publish/fileadmin/user_upload/ebook/taxinvoice.pdf)
 * [[ตัวอย่างการข้อมูลใบ Invoice] Invoiced is an API for billing customers and getting paid.](https://invoiced.com/docs/api/#introduction)
