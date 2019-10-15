@@ -13,6 +13,7 @@
 ](https://stackoverflow.com/questions/52774722/hyperledger-composer-fabric-ca-request-register-failed-with-errors-after-machin)
 * [:wrench: MVCC_READ_CONFLICT when submitting multiple transactions concurrently
 ](https://stackoverflow.com/questions/45347439/mvcc-read-conflict-when-submitting-multiple-transactions-concurrently)
+* [🔧 Hyperledger Fabric | Production| Errors & Solutions.](https://medium.com/@thotanarendranathreddy/hyperledger-fabric-multi-org-multi-channel-kafka-consensus-multi-orderers-errors-9c393791663a)
 
 ## Golang
 * [Gock Expressive HTTP traffic mocking and testing made easy in Go](https://github.com/h2non/gock)
