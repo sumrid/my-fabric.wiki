@@ -99,7 +99,7 @@
 
 ## Linux
 * [Linux command](https://linux.die.net/man/)
-
+## Sequelize
 ## Web site
 * [ใช้ GCP f1-micro รันเว็บไซต์ส่วนตัวฟรีๆ](https://www.patranun.com/2019/06/24/lamp-stack-install-optimize/)
 
