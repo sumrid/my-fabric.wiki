@@ -100,6 +100,8 @@
 ## Linux
 * [Linux command](https://linux.die.net/man/)
 ## Sequelize
+* [hasMany called with something that's not an instance of Sequelize.Model
+](https://stackoverflow.com/questions/44070808/hasmany-called-with-something-thats-not-an-instance-of-sequelize-model)
 ## Web site
 * [ใช้ GCP f1-micro รันเว็บไซต์ส่วนตัวฟรีๆ](https://www.patranun.com/2019/06/24/lamp-stack-install-optimize/)
 
