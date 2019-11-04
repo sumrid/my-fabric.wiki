@@ -59,7 +59,8 @@
 * [สร้าง Single Page Application ด้วย Vue.js และ Firebase authentication](https://medium.com/firebasethailand/%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87-single-page-application-%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2-vue-js-%E0%B9%81%E0%B8%A5%E0%B8%B0-firebase-authentication-1c8219aa77bd)
 * [:wrench: How to get network ip](https://forum.vuejs.org/t/how-to-get-network-ip/64432)
 * [:wrench: Using event modifier .prevent in Vue to submit form without redirection](https://stackoverflow.com/questions/48028718/using-event-modifier-prevent-in-vue-to-submit-form-without-redirection)
-* [[Doc] What is Vue Loader?](https://vue-loader.vuejs.org/)
+* [[Docs] What is Vue Loader?](https://vue-loader.vuejs.org/)
+* [[Docs] Vue style guide](https://vuejs.org/v2/style-guide/)
 
 ## Vuex
 * [ไขข้อสงสัย.. ทำไม ? ต้อง Vuex ..](https://stories.sellsuki.co.th/%E0%B9%84%E0%B8%82%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%AA%E0%B8%87%E0%B8%AA%E0%B8%B1%E0%B8%A2-%E0%B8%97%E0%B8%B3%E0%B9%84%E0%B8%A1-%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%87-vuex-2f8e10c72088)
